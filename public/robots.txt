@@ -1,0 +1,9 @@
+# Titian Nusantara - robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://titiannusantara.id/sitemap.xml
+
+# Disallow admin/private areas
+Disallow: /admin
+Disallow: /api

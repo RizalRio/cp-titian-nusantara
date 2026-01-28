@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+    /* Earth & Soul Palette - Light Mode */
+    --color-titian-sand: #F5F2EA;
+    --color-titian-mist: #E8E6E1;
+    --color-titian-terracotta: #C07F5E;
+    --color-titian-sage: #8FA998;
+    --color-titian-charcoal: #2D2D2D;
+    --color-titian-gold: #D4AF37;
+
+    /* Typography */
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-serif: "DM Serif Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+/* Custom Base Styles */
+@layer base {
+    body {
+        @apply bg-titian-sand text-titian-charcoal font-sans;
+    }
+
+    /* Dark Mode Overrides */
+    .dark body,
+    .dark {
+        --color-titian-sand: #1A1A1A;
+        --color-titian-mist: #2A2A2A;
+        --color-titian-charcoal: #F5F2EA;
+    }
+}
+
+/* Custom Cursor - Desktop Only */
+@media (min-width: 1024px) {
+    body {
+        cursor: none;
+    }
+    a, button, [role="button"], input, textarea, select {
+        cursor: none;
+    }
+}
+
+/* Smooth Transitions for Theme Change */
+* {
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Selection Colors */
+::selection {
+    background-color: var(--color-titian-terracotta);
+    color: var(--color-titian-sand);
+}
